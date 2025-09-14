@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Press Start 2P', cursive;
+    color: #ECEFCA;
+    text-align: center;
+    background: linear-gradient(135deg, #94B4C1, #213448);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.timer {
+    font-size: 32px;
+    background: #111;
+    padding: 20px 40px;
+    border: 4px solid #ECEFCA;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+
+input {
+    font-family: inherit;
+    font-size: 12px;
+    padding: 12px;
+    margin: 10px;
+    text-align: center;
+    border: 3px solid #ECEFCA;
+    background: #222;
+    color: #ECEFCA;
+    width: 120px;
+}
+
+button {
+    font-family: inherit;
+    font-size: 14px;
+    padding: 12px 20px;
+    border: 3px solid #ECEFCA;
+    background: #111;
+    color: #ECEFCA;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #ECEFCA;
+    color: #111;
+}
